@@ -23,7 +23,7 @@ if "resume" not in st.session_state:
 if "job_desc" not in st.session_state:
     st.session_state.job_desc=""
 
-# Title of the Project, change according to your style
+
 st.title("AI Resume Analyzer 📝")
 
 
@@ -57,7 +57,6 @@ def calculate_similarity_bert(text1, text2):
 def get_report(resume,job_desc):
     client = Groq(api_key=api_key)
 
-    # Change the prompt to get the results in your style
     prompt=f"""
     # Context:
     - You are an AI Resume Analyzer, you will be given Candidate's resume and Job Description of the role he is applying for.
